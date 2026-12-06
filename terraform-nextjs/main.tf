@@ -2,15 +2,14 @@
 
 # Provider
 provider "aws" {
-    region = "eu-west-2"
+    region = "eu-north-1"
 }
 
 # Resources 
 
 # S3 Bucket 
 resource "aws_s3_bucket" "website" {
-    bucket = "dg-nextjs-s3-bucket"
-
+    bucket = "nextjs-website-dg"
     tags = {
         Name = "Portfolio Website"
         Environment = "Production"
